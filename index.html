@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Koinotni kashf eting — interaktiv kosmik sayohat. Quyosh sistemasi, galaktikalar va koinot sirlari haqida bilib oling.">
+    <title>Koinotni Kashf Et | Kosmik Sayohat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Star Canvas Background -->
+    <canvas id="starCanvas"></canvas>
+    <!-- Cursor Particles -->
+    <div id="cursorParticles"></div>
+
+    <!-- Navigation -->
+    <nav id="mainNav">
+        <div class="nav-logo">
+            <span class="logo-icon">🚀</span>
+            <span class="logo-text">KOINOT</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero">Bosh Sahifa</a></li>
+            <li><a href="#solar-system">Quyosh Sistemasi</a></li>
+            <li><a href="#galaxies">Galaktikalar</a></li>
+            <li><a href="#facts">Faktlar</a></li>
+            <li><a href="#timeline">Tarix</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Menyu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle" data-animate="fade-down">— VIRTUAL KOSMIK SAYOHAT —</p>
+            <h1 class="hero-title" data-animate="fade-up">
+                <span class="glow-text">KOINOTNI</span>
+                <br>
+                <span class="glow-text accent">KASHF ET</span>
+            </h1>
+            <p class="hero-description" data-animate="fade-up-delay">
+                Yulduzlar orasida sayohat qiling, sayyoralarni o'rganing va koinot sirlarini kashf eting.
+                Cheksiz koinotga xush kelibsiz!
+            </p>
+            <a href="#solar-system" class="hero-btn" data-animate="fade-up-delay2">
+                <span class="btn-icon">🚀</span>
+                <span>Sayohatni Boshlash</span>
+                <div class="btn-glow"></div>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Pastga suring</span>
+        </div>
+    </section>
+
+    <!-- SOLAR SYSTEM SECTION -->
+    <section id="solar-system">
+        <div class="section-header" data-animate="fade-up">
+            <p class="section-label">Bizning uyimiz</p>
+            <h2 class="section-title">Quyosh <span class="accent">Sistemasi</span></h2>
+            <p class="section-desc">Sayyoralarni bosing va ular haqida qiziqarli ma'lumotlarni bilib oling</p>
+        </div>
+        <div class="solar-wrapper" data-animate="fade-up">
+            <div class="solar-container" id="solarSystem">
+                <div class="sun" id="sun">
+                    <div class="sun-glow"></div>
+                    ☀️
+                </div>
+                <!-- Orbits and planets are created via JS -->
+            </div>
+        </div>
+        
+        <div class="planet-selector" id="planetSelector" data-animate="fade-up">
+            <!-- Planet buttons created via JS -->
+        </div>
+    </section>
+
+    <!-- GALAXIES SECTION -->
+    <section id="galaxies">
+        <div class="section-header" data-animate="fade-up">
+            <p class="section-label">Cheksiz olam</p>
+            <h2 class="section-title">Ajoyib <span class="accent">Galaktikalar</span></h2>
+            <p class="section-desc">Koinotdagi eng go'zal va sirli galaktikalarni kashf eting</p>
+        </div>
+        <div class="galaxies-grid" data-animate="fade-up">
+            <div class="galaxy-card glass-card" data-galaxy="milky-way">
+                <div class="galaxy-visual">🌌</div>
+                <h3>Somon Yo'li</h3>
+                <p>Bizning uyimiz — 200 milliarddan ortiq yulduzni o'z ichiga olgan spiral galaktika</p>
+                <div class="galaxy-stats">
+                    <span>📏 100,000 yorug'lik yili</span>
+                    <span>⭐ 200+ mlrd yulduz</span>
+                </div>
+            </div>
+            <div class="galaxy-card glass-card" data-galaxy="andromeda">
+                <div class="galaxy-visual">🌀</div>
+                <h3>Andromeda</h3>
+                <p>Bizning eng yaqin galaktik qo'shnimiz — 2.5 million yorug'lik yili masofada</p>
+                <div class="galaxy-stats">
+                    <span>📏 220,000 yorug'lik yili</span>
+                    <span>⭐ 1 trillion yulduz</span>
+                </div>
+            </div>
+            <div class="galaxy-card glass-card" data-galaxy="whirlpool">
+                <div class="galaxy-visual">💫</div>
+                <h3>Girdob Galaktikasi</h3>
+                <p>Koinotdagi eng chiroyli spiral galaktikalardan biri — M51 nomi bilan ham tanilgan</p>
+                <div class="galaxy-stats">
+                    <span>📏 76,000 yorug'lik yili</span>
+                    <span>⭐ 160+ mlrd yulduz</span>
+                </div>
+            </div>
+            <div class="galaxy-card glass-card" data-galaxy="sombrero">
+                <div class="galaxy-visual">🪐</div>
+                <h3>Sombrero Galaktikasi</h3>
+                <p>O'zining keng changlik halqasi bilan ajralib turadigan noyob galaktika</p>
+                <div class="galaxy-stats">
+                    <span>📏 50,000 yorug'lik yili</span>
+                    <span>⭐ 100+ mlrd yulduz</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FACTS SECTION -->
+    <section id="facts">
+        <div class="section-header" data-animate="fade-up">
+            <p class="section-label">Hayratlanarli raqamlar</p>
+            <h2 class="section-title">Koinot <span class="accent">Faktlari</span></h2>
+        </div>
+        <div class="facts-grid" data-animate="fade-up">
+            <div class="fact-card glass-card">
+                <div class="fact-icon">⭐</div>
+                <div class="fact-number" data-target="200" data-suffix=" mlrd+">0</div>
+                <p class="fact-label">Somon Yo'lidagi yulduzlar</p>
+            </div>
+            <div class="fact-card glass-card">
+                <div class="fact-icon">🚀</div>
+                <div class="fact-number" data-target="28000" data-suffix=" km/s">0</div>
+                <p class="fact-label">XKS tezligi (soatiga)</p>
+            </div>
+            <div class="fact-card glass-card">
+                <div class="fact-icon">🌍</div>
+                <div class="fact-number" data-target="4600" data-suffix=" mln">0</div>
+                <p class="fact-label">Yerning yoshi (yil)</p>
+            </div>
+            <div class="fact-card glass-card">
+                <div class="fact-icon">🌡️</div>
+                <div class="fact-number" data-target="5500" data-suffix="°C">0</div>
+                <p class="fact-label">Quyosh sirti harorati</p>
+            </div>
+            <div class="fact-card glass-card">
+                <div class="fact-icon">🌙</div>
+                <div class="fact-number" data-target="384400" data-suffix=" km">0</div>
+                <p class="fact-label">Yerdan Oygacha masofa</p>
+            </div>
+            <div class="fact-card glass-card">
+                <div class="fact-icon">☀️</div>
+                <div class="fact-number" data-target="1300" data-suffix="x">0</div>
+                <p class="fact-label">Yupiterga sig'adigan Yer soni</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE SECTION -->
+    <section id="timeline">
+        <div class="section-header" data-animate="fade-up">
+            <p class="section-label">Koinot tarixi</p>
+            <h2 class="section-title">Buyuk <span class="accent">Kashfiyotlar</span></h2>
+        </div>
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+            <div class="timeline-item left" data-animate="slide-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <span class="timeline-year">1957</span>
+                    <h3>Sputnik-1</h3>
+                    <p>Insoniyat tarixida birinchi sun'iy yo'ldosh kosmosga uchirildi. Kosmos erasining boshlanishi!</p>
+                </div>
+            </div>
+            <div class="timeline-item right" data-animate="slide-left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <span class="timeline-year">1961</span>
+                    <h3>Yuriy Gagarin</h3>
+                    <p>Birinchi inson kosmosga chiqdi! "Poyexali!" — degan so'zlar tarixga kirdi.</p>
+                </div>
+            </div>
+            <div class="timeline-item left" data-animate="slide-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <span class="timeline-year">1969</span>
+                    <h3>Oyga Qo'nish</h3>
+                    <p>Neil Armstrong Oy yuzasiga qadam qo'ydi: "Inson uchun kichik qadam, insoniyat uchun ulkan sakrash."</p>
+                </div>
+            </div>
+            <div class="timeline-item right" data-animate="slide-left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <span class="timeline-year">1990</span>
+                    <h3>Hubble Teleskopi</h3>
+                    <p>Kosmosga Hubble teleskopi o'rnatildi — koinotning eng chuqur suratlarini olish imkonini berdi.</p>
+                </div>
+            </div>
+            <div class="timeline-item left" data-animate="slide-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <span class="timeline-year">2012</span>
+                    <h3>Curiosity Marsda</h3>
+                    <p>NASA ning Curiosity roveri Marsga muvaffaqiyatli qo'ndi va qizil sayyorani o'rganishni boshladi.</p>
+                </div>
+            </div>
+            <div class="timeline-item right" data-animate="slide-left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-card">
+                    <span class="timeline-year">2021</span>
+                    <h3>James Webb Teleskopi</h3>
+                    <p>Eng kuchli kosmik teleskop — koinotning dastlabki yulduzlarini ko'rish imkoniyatini berdi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUOTE & AUTHOR SECTION -->
+    <section id="quote-section">
+        <div class="quote-container" data-animate="fade-up">
+            <div class="quote-marks">"</div>
+            <blockquote class="quote-text">
+                Yer — insoniyat beshigi, lekin beshikda abadiy yashab bo'lmaydi.
+            </blockquote>
+            <cite class="quote-author">— Konstantin Tsiolkovskiy</cite>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">KOINOT</span>
+                <p class="footer-tagline">Koinotni kashf eting. Yulduzlarga intiling.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#hero">Bosh Sahifa</a>
+                <a href="#solar-system">Quyosh Sistemasi</a>
+                <a href="#galaxies">Galaktikalar</a>
+                <a href="#facts">Faktlar</a>
+                <a href="#timeline">Tarix</a>
+            </div>
+            <div class="footer-socials">
+                <a href="#" class="social-btn" aria-label="Telegram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                </a>
+                <a href="#" class="social-btn" aria-label="Instagram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                </a>
+                <a href="#" class="social-btn" aria-label="GitHub">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-author">
+                <div class="author-badge glass-card">
+                    <span class="author-icon">👨‍🚀</span>
+                    <div class="author-info">
+                        <span class="author-label">Ishlab chiquvchi</span>
+                        <span class="author-name">Qudratillo Xamidjonov</span>
+                    </div>
+                    <div class="author-glow"></div>
+                </div>
+            </div>
+            <p class="copyright">© 2026 KOINOT. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- Planet Info Modal -->
+    <div class="planet-modal" id="planetModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modalClose">✕</button>
+            <div class="modal-planet-icon" id="modalIcon"></div>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <div class="modal-stats" id="modalStats"></div>
+            <p class="modal-fact" id="modalFact"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
